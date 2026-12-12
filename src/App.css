@@ -1,0 +1,19 @@
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: clip;
+}
+
+/* Consistent text selection */
+::selection {
+  background: #a78bfa;
+  color: #11111b;
+}
+
+/* Prevent unwanted image overflow */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
